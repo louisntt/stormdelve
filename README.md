@@ -41,6 +41,14 @@ Co-op connects players' browsers directly to each other, so players can see each
 
 Keys can be changed under **Options**. A computer with a mouse plays best; phones work too.
 
+## Your progress
+
+Enter your name and your hero levels, gold and unlocks are kept in your browser for next time. To carry them to another device, press your name in the menu and copy your save code.
+
+## If it runs slowly
+
+The game lowers its own quality when it needs to. You can also set **Options, Graphics, Quality** to Low, close other tabs, and check that hardware acceleration is on in your browser's settings.
+
 ## About
 
 Early version, updated often. Refresh the page to get the newest one; the **Workshop** screen in the game lists what changed and what comes next.
