@@ -29,6 +29,8 @@ XP is shared, and everyone picks upgrades at the same time. More players bring m
 
 Co-op connects players' browsers directly to each other, so players can see each other's IP address. Play with people you trust.
 
+![A group of heroes lifted out of the map by a column of light](images/extraction.jpg)
+
 ## Controls
 
 | Key | Does |
