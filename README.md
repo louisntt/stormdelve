@@ -1,3 +1,5 @@
+<img src="images/icon.svg" width="120" alt="A hooded hero standing in a column of light">
+
 # Stormdelve
 
 **[Play it now](https://louisntt.github.io/stormdelve/)** in your browser. Nothing to install, no account.
