@@ -88,4 +88,15 @@ The creatures are reworked (reshaped, recoloured, re-animated) from these sculpt
 - [Armoured Spirit Bear](https://sketchfab.com/3d-models/none-ee35b05e40ac463da7c8ae92f701cf78) by borisvdb
 - [Beetle King](https://sketchfab.com/3d-models/none-371fdacc344b417c933d12ff44de7acf) by SaVVy3DArt
 
+## Weapon credits
+
+Reworked in the same way, also under CC BY 4.0:
+
+- [Sword](https://sketchfab.com/3d-models/none-2c74c5bb19be4133b16512fbc5f2cded) by Cyril43
+- [Ancient Flamberge](https://sketchfab.com/3d-models/none-5e254ab0561e44069aa5445e35342ec7) by Turstrigo
+- [Sword Test](https://sketchfab.com/3d-models/none-ef52c640195b4735a01411ad3d6a45da) by JoseDiaz
+- [Sword](https://sketchfab.com/3d-models/none-b1348ad705b64f3ebc18758851c808a5) by Cyril43
+- [DRAGON SWORD](https://sketchfab.com/3d-models/none-bcd209aa0bb049e98cc258f2f539ba94) by Adriancgmask
+- [Epic "LAVA SWORD](https://sketchfab.com/3d-models/none-09b00d873ecf4bd79f3225cb70f763ca) by BlueMesh
+
 Scanned plants, stone and light are from [Poly Haven](https://polyhaven.com) (CC0).
